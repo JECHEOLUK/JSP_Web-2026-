@@ -1,0 +1,36 @@
+<%@ page language="java" contentType="text/html; charset=UTF-8"
+	pageEncoding="UTF-8"%>
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>response_sendRedirect</title>
+</head>
+<body>
+	<style>
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	min-height: 100vh;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	color: white;
+}
+
+h2 {
+	text-align: center;
+	font-size: 2rem;
+}
+</style>
+</head>
+<body>
+	<h2>forward_action.jsp</h2>
+
+	<%
+	request.setCharacterEncoding("utf-8");
+	%>
+	
+	<% response.sendRedirect("page_control_end.jsp"); %>
+</body>
+</html>
